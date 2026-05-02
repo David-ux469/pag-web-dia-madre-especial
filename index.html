@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Mamá - Manual Anti-Caos Deluxe</title>
+  <style>
+    :root {
+      --bg: #fff6fb;
+      --card: #ffffff;
+      --buganvilla: #c2185b;
+      --buganvilla-soft: #e91e63;
+      --text: #3a2330;
+      --muted: #7d5b6b;
+      --ok: #2e7d32;
+      --shadow: 0 10px 30px rgba(194, 24, 91, 0.12);
+      --radius: 18px;
+      --max: 1100px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, #ffd4e7 0%, transparent 40%),
+        radial-gradient(circle at bottom left, #ffd9ec 0%, transparent 35%),
+        var(--bg);
+      line-height: 1.55;
+    }
+
+    .container {
+      width: min(92%, var(--max));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 72px 0 40px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      color: var(--buganvilla);
+      letter-spacing: 0.4px;
+    }
+
+    .hero p {
+      margin: 0 auto;
+      max-width: 760px;
+      font-size: clamp(1rem, 2.2vw, 1.2rem);
+      color: var(--muted);
+    }
+
+    .pill {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #ffe2ef;
+      color: var(--buganvilla);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(12, 1fr);
+      margin: 26px 0 60px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px;
+      border: 1px solid #ffd4e7;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: var(--buganvilla);
+      font-size: 1.35rem;
+    }
+
+    .card p {
+      margin-bottom: 0;
+    }
+
+    .big {
+      grid-column: span 12;
+    }
+
+    .half {
+      grid-column: span 12;
+    }
+
+    .list {
+      margin: 12px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .list li {
+      background: #fff3f8;
+      border: 1px solid #ffd8e9;
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .list strong {
+      color: var(--buganvilla-soft);
+    }
+
+    .steps {
+      counter-reset: paso;
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .steps li {
+      background: #fff7fb;
+      border-left: 5px solid var(--buganvilla);
+      border-radius: 12px;
+      padding: 12px 14px;
+      counter-increment: paso;
+    }
+
+    .steps li::before {
+      content: "Paso " counter(paso) " · ";
+      color: var(--buganvilla);
+      font-weight: 700;
+    }
+
+    .checklist {
+      margin-top: 14px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .check {
+      display: flex;
+      align-items: start;
+      gap: 9px;
+      background: #fff7fb;
+      border: 1px solid #f8cfe2;
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    .check input {
+      margin-top: 3px;
+      accent-color: var(--ok);
+      transform: scale(1.1);
+    }
+
+    .final {
+      text-align: center;
+      padding: 6px 0 66px;
+    }
+
+    .letter {
+      margin: 18px auto 0;
+      max-width: 750px;
+      background: linear-gradient(135deg, #ffffff 0%, #fff0f8 100%);
+      border: 1px solid #f6cade;
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .letter h3 {
+      margin: 0 0 8px;
+      color: var(--buganvilla);
+      font-size: 1.3rem;
+    }
+
+    .heart {
+      font-size: 1.6rem;
+      color: var(--buganvilla);
+      margin-left: 4px;
+    }
+
+    footer {
+      border-top: 1px solid #f3c6da;
+      padding: 14px 0 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (min-width: 760px) {
+      .half {
+        grid-column: span 6;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero container">
+    <h1>Mamá, Manual Oficial de Supervivencia</h1>
+    <p>
+      Guía no autorizada pero muy real para criar a una criatura adorable, intensa y con energía
+      de tres cafés seguidos. Todo en modo buganvilla y con risas.
+    </p>
+    <span class="pill">Edición especial: "Mamá nunca se rinde"</span>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card big">
+        <h2>Las 4 leyes de la crianza con humor</h2>
+        <ul class="list">
+          <li><strong>Amor visible:</strong> abrazos, besos y "te quiero" aunque lleve una croqueta en el pelo.</li>
+          <li><strong>Límites claros:</strong> no se negocia: dormir, recoger y no pintar la pared como si fuera un mural.</li>
+          <li><strong>Ejemplo diario:</strong> si tú respiras hondo, no explotas y hablas bien... copian eso (milagro real).</li>
+          <li><strong>Respeto mutuo:</strong> pedir perdón, dar las gracias y debatir sin convertir el salón en un ring.</li>
+        </ul>
+      </article>
+
+      <article class="card half">
+        <h2>Guía rápida por niveles</h2>
+        <ul class="steps">
+          <li><strong>0-6 años:</strong> abrazos, cuentos y repetir "eso no va en la nariz" unas 40 veces.</li>
+          <li><strong>7-12 años:</strong> mini responsabilidades, menos drama y más "hablamos y lo resolvemos".</li>
+          <li><strong>13+ años:</strong> modo ninja: escuchar, no invadir, y poner límites sin soltar el discurso de 3 horas.</li>
+        </ul>
+      </article>
+
+      <article class="card half">
+        <h2>Checklist anti-caos del día</h2>
+        <div class="checklist">
+          <label class="check"><input type="checkbox">Le di tiempo de calidad sin mirar el movil cada 8 segundos.</label>
+          <label class="check"><input type="checkbox">Corregi sin convertirme en dragon legendario.</label>
+          <label class="check"><input type="checkbox">Le celebre algo bueno (aunque sea recoger un calcetin).</label>
+          <label class="check"><input type="checkbox">Fui ejemplo, no solo altavoz de normas.</label>
+          <label class="check"><input type="checkbox">Cerramos el dia con abrazo y paz en vez de debate final.</label>
+        </div>
+      </article>
+    </section>
+
+    <section class="final">
+      <div class="letter">
+        <h3>"Mamá: CEO del universo familiar" <span class="heart">❤</span></h3>
+        <p>
+          Mami, yo llegue al mundo en modo supervivencia: naci con 2,5 meses de adelanto y pesando 1 kg y 4 g.
+          Desde Neonatos hasta hoy, siempre estuviste ahi, firme, cuidandome como una campeona.
+          Ahora me toca la fase adolescente rebelde que te deja cansada... pero aun asi te saca risas.
+          Gracias por no soltarme nunca, por ser refugio, fuerza y la reina del humor en casa
+          (no es por ser pesado pero desinstalame el control parental plis).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Hecho con humor, buganvilla y muchisimo amor para la jefa de la casa.
+  </footer>
+</body>
+</html>
